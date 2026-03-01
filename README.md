@@ -3,7 +3,7 @@ Ce projet montre comment configurer un système mini-SIEM (Security Information 
 
 ## 📦 Qu'est-ce que la pile ELK ?
 
-The **ELK Stack** is a powerful open-source log analysis platform composed of three main tools:
+La **pile ELK** est une puissante plateforme open-source d'analyse de logs composée de trois outils principaux:
 
 | Outil              | Description                                                                 |
 | ----------------- | --------------------------------------------------------------------------- |
